@@ -16,3 +16,4 @@ python app.py
 ## Tác giả
 
 lxndc
+##Giới thiệu tính năng
